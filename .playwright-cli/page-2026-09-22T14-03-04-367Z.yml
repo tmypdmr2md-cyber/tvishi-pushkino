@@ -1,0 +1,149 @@
+- generic [active] [ref=f1e1]:
+  - link "Перейти к содержанию" [ref=f1e2] [cursor=pointer]:
+    - /url: "#main-content"
+  - banner [ref=f1e3]:
+    - generic [ref=f1e4]:
+      - link "Твиши — на главную" [ref=f1e5] [cursor=pointer]:
+        - /url: /
+        - img "Твиши" [ref=f1e6]
+      - button "Открыть меню" [ref=f1e7] [cursor=pointer]
+  - main [ref=f1e10]:
+    - region [ref=f1e11]:
+      - img "Фирменная вывеска ресторана Твиши на тёмно-бирюзовой стене" [ref=f1e12]
+      - generic [ref=f1e14]:
+        - paragraph [ref=f1e15]: TVISHI · Пушкино
+        - heading "Грузинская кухня. Тёплые встречи. В Пушкино." [level=1] [ref=f1e16]: Грузинская кухня.Тёплые встречи.В Пушкино.
+        - link "Посмотреть меню" [ref=f1e17] [cursor=pointer]:
+          - /url: /menu
+    - generic [ref=f1e21]:
+      - generic [ref=f1e22]:
+        - paragraph [ref=f1e23]: О ресторане
+        - heading "Здесь собираются за одним столом" [level=2] [ref=f1e24]: Здесь собираютсяза одним столом
+        - paragraph [ref=f1e25]: Твиши — современный ресторан грузинской и европейской кухни, место для семейных обедов, дружеских встреч и спокойных вечеров.
+        - link "Познакомиться с меню" [ref=f1e26] [cursor=pointer]:
+          - /url: /menu
+      - generic [ref=f1e30]:
+        - img "Светлый зал ресторана Твиши с круглыми столами" [ref=f1e33]
+        - generic [ref=f1e34]: Камерный зал · Тёплый свет
+    - generic [ref=f1e36]:
+      - generic [ref=f1e37]:
+        - paragraph [ref=f1e38]: Наше меню
+        - heading "Грузия начинается с большого стола" [level=2] [ref=f1e39]: Грузия начинаетсяс большого стола
+        - paragraph [ref=f1e40]: Хачапури, хинкали, блюда на мангале и европейская кухня — всё меню собрано на одной странице.
+      - generic [ref=f1e41]:
+        - link [ref=f1e43] [cursor=pointer]:
+          - /url: /menu#khachapuri
+          - img "Хачапури по-аджарски" [ref=f1e44]
+          - generic [ref=f1e45]: Хачапури
+        - generic [ref=f1e49]:
+          - link [ref=f1e50] [cursor=pointer]:
+            - /url: /menu#salads
+            - img "Салат с креветками, сыром и гранатом" [ref=f1e51]
+            - generic [ref=f1e52]: Салаты
+          - link "Мангал" [ref=f1e56] [cursor=pointer]:
+            - /url: /menu#grill
+          - link "Хинкали" [ref=f1e59] [cursor=pointer]:
+            - /url: /menu#khinkali
+    - generic [ref=f1e62]:
+      - img "Горячий хачапури с тянущимся сыром" [ref=f1e64]
+      - generic [ref=f1e65]:
+        - paragraph [ref=f1e66]: Из кухни
+        - heading "Горячее. Прямо к столу." [level=2] [ref=f1e67]: Горячее.Прямо к столу.
+        - paragraph [ref=f1e68]: Хачапури выпекаем к вашему заказу — чтобы сыр оставался горячим, а встреча начиналась с аромата свежего теста.
+        - link "Выбрать хачапури" [ref=f1e69] [cursor=pointer]:
+          - /url: /menu#khachapuri
+    - generic [ref=f1e73]:
+      - generic [ref=f1e74]:
+        - paragraph [ref=f1e75]: Не только кухня
+        - heading "Место, в котором хочется задержаться" [level=2] [ref=f1e76]: Место, в которомхочется задержаться
+      - img "Декоративный фонарь и живые растения в интерьере" [ref=f1e80]
+      - img "Сервированный стол в ресторане Твиши" [ref=f1e84]
+      - generic [ref=f1e85]:
+        - paragraph [ref=f1e86]: Для всей семьи
+        - heading "Большие встречи для маленьких и взрослых." [level=3] [ref=f1e87]: Большие встречидля маленькихи взрослых.
+        - paragraph [ref=f1e88]: В меню есть отдельный детский раздел, а в зале достаточно спокойно для общего семейного обеда.
+    - generic [ref=f1e89]:
+      - img "Цветы и бокалы для особенного вечера" [ref=f1e91]
+      - generic [ref=f1e92]:
+        - paragraph [ref=f1e93]: Банкеты и события
+        - heading "Особенный вечер начинается здесь" [level=2] [ref=f1e94]: Особенный вечерначинается здесь
+        - paragraph [ref=f1e95]: Дни рождения, семейные вечера и встречи с близкими. Позвоните — команда ресторана расскажет о доступных вариантах.
+        - link "Позвонить" [ref=f1e96] [cursor=pointer]:
+          - /url: tel:+79858877713
+    - generic [ref=f1e99]:
+      - img "Хачапури для заказа домой" [ref=f1e100]
+      - generic [ref=f1e102]:
+        - paragraph [ref=f1e103]: Еда навынос и доставка
+        - heading "Твиши у вас дома" [level=2] [ref=f1e104]: Твишиу вас дома
+        - paragraph [ref=f1e105]: Уточнить условия и оформить заказ можно по телефону ресторана.
+        - link "+7 (985) 887-77-13" [ref=f1e106] [cursor=pointer]:
+          - /url: tel:+79858877713
+    - region [ref=f1e109]:
+      - generic [ref=f1e110]:
+        - generic [ref=f1e111]:
+          - paragraph [ref=f1e112]: Твиши в деталях
+          - heading "Тихо. Тепло. По-домашнему." [level=2] [ref=f1e113]: Тихо. Тепло.По-домашнему.
+        - generic [ref=f1e114]:
+          - img "Интерьер ресторана" [ref=f1e116]
+          - img "Хачапури с сыром" [ref=f1e118]
+          - img "Деталь интерьера" [ref=f1e120]
+          - img "Праздничная сервировка" [ref=f1e122]
+    - generic [ref=f1e124]:
+      - generic [ref=f1e125]:
+        - paragraph [ref=f1e126]: Контакты
+        - heading "До встречи в Твиши" [level=2] [ref=f1e127]: До встречив Твиши
+        - generic [ref=f1e128]:
+          - link "Позвонить" [ref=f1e129] [cursor=pointer]:
+            - /url: tel:+79858877713
+          - link "Построить маршрут" [ref=f1e132] [cursor=pointer]:
+            - /url: https://yandex.ru/maps/org/tvishi/81787539761/
+      - generic [ref=f1e136]:
+        - generic [ref=f1e137]:
+          - generic [ref=f1e141]: Адрес
+          - link "Московская область, Пушкино, 1-й Некрасовский проезд, 6" [ref=f1e142] [cursor=pointer]:
+            - /url: https://yandex.ru/maps/org/tvishi/81787539761/
+        - generic [ref=f1e143]:
+          - generic [ref=f1e146]: Телефон
+          - link "+7 (985) 887-77-13" [ref=f1e147] [cursor=pointer]:
+            - /url: tel:+79858877713
+        - generic [ref=f1e148]:
+          - generic [ref=f1e152]: Режим работы
+          - paragraph [ref=f1e153]: Ежедневно, 10:00–22:00
+        - generic [ref=f1e154]:
+          - generic [ref=f1e155]: Мы ВКонтакте
+          - link "vk.ru/tvishi_nsk" [ref=f1e156] [cursor=pointer]:
+            - /url: https://vk.ru/tvishi_nsk
+  - contentinfo [ref=f1e160]:
+    - generic [ref=f1e161]:
+      - generic [ref=f1e162]:
+        - img "Твиши" [ref=f1e164]
+        - paragraph [ref=f1e165]: Ресторан грузинскойи европейской кухни
+      - navigation "Навигация в подвале" [ref=f1e166]:
+        - link "Меню" [ref=f1e167] [cursor=pointer]:
+          - /url: /menu
+        - link "О ресторане" [ref=f1e168] [cursor=pointer]:
+          - /url: /#about
+        - link "Атмосфера" [ref=f1e169] [cursor=pointer]:
+          - /url: /#atmosphere
+        - link "Банкеты" [ref=f1e170] [cursor=pointer]:
+          - /url: /#events
+        - link "Контакты" [ref=f1e171] [cursor=pointer]:
+          - /url: /#contacts
+      - generic [ref=f1e172]:
+        - link "+7 (985) 887-77-13" [ref=f1e173] [cursor=pointer]:
+          - /url: tel:+79858877713
+        - link "Пушкино, 1-й Некрасовский проезд, 6" [ref=f1e174] [cursor=pointer]:
+          - /url: https://yandex.ru/maps/org/tvishi/81787539761/
+        - generic [ref=f1e178]: Ежедневно, 10:00–22:00
+        - link "ВКонтакте" [ref=f1e179] [cursor=pointer]:
+          - /url: https://vk.ru/tvishi_nsk
+    - generic [ref=f1e183]:
+      - generic [ref=f1e184]: © 2026 TVISHI
+      - link "Политика конфиденциальности" [ref=f1e185] [cursor=pointer]:
+        - /url: /privacy
+  - generic "Быстрые действия" [ref=f1e186]:
+    - link "Позвонить" [ref=f1e187] [cursor=pointer]:
+      - /url: tel:+79858877713
+    - link "Маршрут" [ref=f1e190] [cursor=pointer]:
+      - /url: https://yandex.ru/maps/org/tvishi/81787539761/
+  - alert [ref=f1e194]
